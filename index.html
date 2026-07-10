@@ -1197,7 +1197,7 @@
             const raw = 'Your Vision. My Strategy. Sustainable Growth.';
             if (charIndex <= raw.length) {
               const display = raw.substring(0, charIndex);
-              const styled = display.replace('My Strategy.', '<span class="highlight">Operational Clarity.</span>');
+              const styled = display.replace('My Strategy.', '<span class="highlight">My Strategy.</span>');
               heroTitle.innerHTML = styled + '<span class="typing-cursor"></span>';
               charIndex++;
               setTimeout(typeLoop, 55);
