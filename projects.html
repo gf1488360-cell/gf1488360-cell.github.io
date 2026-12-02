@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Ghulam Farid — Projects</title>
+  <title>Ghulam Farid — Projects &amp; Case Studies</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -15,12 +15,15 @@
       --primary-navy: #081F63; --royal-blue: #007BFF; --sky-blue: #29A8FF;
       --white: #FFFFFF; --bg-soft: #F7F9FC; --card-border: #DCE5EF;
       --text-primary: #0D1B2A; --text-secondary: #5B677A;
-      --glass-bg: rgba(255,255,255,0.74); --glass-border: rgba(255,255,255,0.65);
+      --glass-bg: rgba(255,255,255,0.76); --glass-border: rgba(255,255,255,0.68);
       --shadow-card: 0 15px 40px rgba(8,31,99,0.08); --shadow-nav: 0 10px 25px rgba(8,31,99,0.08);
       --radius-card: 24px; --radius-btn: 14px; --transition: all 0.25s cubic-bezier(0.16,1,0.3,1);
     }
     html { scroll-behavior: smooth; }
-    body { font-family: 'Inter', sans-serif; background: var(--bg-soft); color: var(--text-primary); line-height: 1.65; overflow-x: hidden; min-height: 100vh; }
+    body {
+      font-family: 'Inter', sans-serif; background: var(--bg-soft); color: var(--text-primary);
+      line-height: 1.65; overflow-x: hidden; min-height: 100vh;
+    }
     .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; position: relative; }
     h1, h2, h3, h4 { font-family: 'Space Grotesk', sans-serif; font-weight: 600; color: var(--text-primary); line-height: 1.2; }
     a, button { touch-action: manipulation; }
@@ -29,7 +32,7 @@
     #three-overlay { background: radial-gradient(ellipse at center, rgba(247,249,252,0.14) 0%, rgba(247,249,252,0.68) 100%); }
 
     .top-bar { position: relative; z-index: 1002; background: rgba(8,31,99,0.94); color: var(--white); font-size: 0.62rem; font-weight: 600; letter-spacing: 2px; padding: 9px 0; text-align: center; }
-    .main-nav { position: sticky; top: 0; z-index: 1000; background: rgba(255,255,255,0.84); backdrop-filter: blur(18px); padding: 13px 0; border-bottom: 1px solid var(--card-border); box-shadow: var(--shadow-nav); }
+    .main-nav { position: sticky; top: 0; z-index: 1000; background: rgba(255,255,255,0.85); backdrop-filter: blur(18px); padding: 13px 0; border-bottom: 1px solid var(--card-border); box-shadow: var(--shadow-nav); }
     .nav-wrapper { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
     .brand-link { text-decoration: none; display: block; min-width: 0; }
     .logo-name { font-size: 1.35rem; font-weight: 700; font-family: 'Space Grotesk', sans-serif; color: var(--primary-navy); white-space: nowrap; }
@@ -38,9 +41,10 @@
     .nav-list { display: flex; list-style: none; gap: 8px; align-items: center; flex-wrap: wrap; }
     .nav-list a { text-decoration: none; font-size: 0.84rem; font-weight: 600; color: var(--text-primary); padding: 7px 12px; border-radius: 9px; transition: var(--transition); white-space: nowrap; }
     .nav-list a:hover, .nav-list a.active { color: var(--white); background: linear-gradient(135deg, var(--primary-navy), var(--royal-blue)); }
-    .nav-cta { background: linear-gradient(135deg, var(--primary-navy), var(--royal-blue)); color: var(--white); padding: 10px 18px; text-decoration: none; font-weight: 700; font-size: 0.78rem; border-radius: var(--radius-btn); white-space: nowrap; }
+    .nav-cta { background: linear-gradient(135deg, var(--primary-navy), var(--royal-blue)); color: var(--white); padding: 10px 18px; text-decoration: none; font-weight: 700; font-size: 0.78rem; border-radius: var(--radius-btn); white-space: nowrap; transition: var(--transition); }
+    .nav-cta:hover { transform: translateY(-1px); }
 
-    .mobile-toggle { display: none; flex-direction: column; justify-content: center; gap: 5px; width: 42px; height: 42px; background: rgba(255,255,255,0.8); border: 1px solid var(--card-border); border-radius: 10px; cursor: pointer; flex-shrink: 0; }
+    .mobile-toggle { display: none; flex-direction: column; justify-content: center; gap: 5px; width: 42px; height: 42px; background: rgba(255,255,255,0.85); border: 1px solid var(--card-border); border-radius: 10px; cursor: pointer; flex-shrink: 0; }
     .mobile-toggle span { width: 20px; height: 2px; background: var(--text-primary); margin: 0 auto; }
     @media (max-width: 1024px) { .nav-list, .nav-cta { display: none; } .mobile-toggle { display: flex; } }
 
@@ -55,17 +59,25 @@
     main { position: relative; z-index: 2; padding: 48px 0 80px; }
     .label { font-size: 0.72rem; letter-spacing: 3px; text-transform: uppercase; font-weight: 700; color: var(--royal-blue); margin-bottom: 10px; display: block; }
     h1 { font-size: clamp(1.85rem, 3.4vw, 2.7rem); margin-bottom: 12px; }
-    .lead { color: var(--text-secondary); max-width: 72ch; margin-bottom: 24px; font-size: 0.96rem; }
-    .filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 24px; }
-    .f-btn { padding: 9px 16px; border-radius: 999px; border: 1px solid var(--card-border); background: rgba(255,255,255,0.8); font-size: 0.82rem; font-weight: 600; color: var(--text-primary); cursor: pointer; transition: var(--transition); }
+    .lead { color: var(--text-secondary); max-width: 74ch; margin-bottom: 24px; font-size: 0.96rem; }
+
+    .filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 26px; }
+    .f-btn { padding: 9px 16px; border-radius: 999px; border: 1px solid var(--card-border); background: rgba(255,255,255,0.85); font-size: 0.82rem; font-weight: 600; color: var(--text-primary); cursor: pointer; transition: var(--transition); }
     .f-btn.active, .f-btn:hover { background: var(--royal-blue); color: var(--white); border-color: var(--royal-blue); }
+
     .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
     @media (max-width: 820px) { .grid-2 { grid-template-columns: 1fr; } }
-    .glass { background: var(--glass-bg); backdrop-filter: blur(18px); border: 1px solid var(--glass-border); border-radius: var(--radius-card); padding: 26px 28px; box-shadow: var(--shadow-card); position: relative; overflow: hidden; }
+
+    .glass {
+      background: var(--glass-bg); backdrop-filter: blur(18px); border: 1px solid var(--glass-border);
+      border-radius: var(--radius-card); padding: 26px 28px; box-shadow: var(--shadow-card);
+      position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between;
+    }
     .glass::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 3px; background: linear-gradient(90deg, var(--royal-blue), var(--sky-blue)); }
-    .glass h3 { font-size: 1.18rem; margin-bottom: 10px; }
+    .glass h3 { font-size: 1.16rem; margin-bottom: 10px; color: var(--primary-navy); }
     .glass p { font-size: 0.92rem; color: var(--text-secondary); }
-    .tag { display: inline-block; margin-top: 14px; font-size: 0.74rem; font-weight: 700; color: var(--primary-navy); background: rgba(8,31,99,0.06); padding: 4px 10px; border-radius: 8px; }
+    .meta-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+    .tag { display: inline-block; font-size: 0.73rem; font-weight: 700; color: var(--primary-navy); background: rgba(8,31,99,0.06); padding: 4px 10px; border-radius: 8px; }
 
     footer { position: relative; z-index: 2; background: var(--primary-navy); color: var(--white); padding: 42px 0 24px; font-size: 0.85rem; }
     .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; }
@@ -86,7 +98,7 @@
 </head>
 <body>
   <div id="three-canvas"></div><div id="three-overlay"></div>
-  <div class="top-bar"><div class="container">PROJECTS &amp; FRAMEWORKS · PRODUCTS, CONCEPTS &amp; STRATEGIC MODELS</div></div>
+  <div class="top-bar"><div class="container">PROJECTS, FRAMEWORKS &amp; CASE STUDIES · FARIDEX LABS &amp; STRATEGY</div></div>
 
   <nav class="main-nav" aria-label="Primary Navigation">
     <div class="container nav-wrapper">
@@ -121,46 +133,149 @@
 
   <main>
     <div class="container">
-      <span class="label">Projects</span>
-      <h1>Products, Ventures &amp; Strategic Frameworks</h1>
-      <p class="lead">Selected builds, product concepts, and analytical models developed across FaridEx Labs and strategy work[cite: 2].</p>
+      <span class="label">Projects &amp; Case Studies</span>
+      <h1>Strategic Frameworks, Products &amp; Case Studies</h1>
+      <p class="lead">
+        Frameworks, analytical tools, and market/product case studies authored across FaridEx Labs and strategy work.
+      </p>
 
-      <div class="filters" role="group" aria-label="Filter projects">
+      <div class="filters" role="group" aria-label="Filter projects and case studies">
         <button class="f-btn active" data-filter="all">All</button>
-        <button class="f-btn" data-filter="products">Products &amp; Concepts</button>
-        <button class="f-btn" data-filter="frameworks">Frameworks &amp; Cases</button>
+        <button class="f-btn" data-filter="tools-frameworks">Tools &amp; Frameworks</button>
+        <button class="f-btn" data-filter="case-studies">Case Studies</button>
       </div>
 
       <div class="grid-2" id="projGrid">
-        <article class="glass" data-cat="products">
-          <h3>RevenuePilot (FaridEx Labs)</h3>
-          <p>Pre-development revenue feasibility scoring tool evaluating commercial return profiles against localized PKR customer values, CAC burdens, and capital safety thresholds[cite: 2].</p>
-          <span class="tag">Product · Feasibility</span>
+        <article class="glass" data-cat="tools-frameworks">
+          <div>
+            <h3>RevenuePilot (FaridEx Labs)</h3>
+            <p>Pre-development commercial feasibility scoring engine evaluating localized revenue viability, PKR customer value, CAC burdens, and capital safety thresholds before building.</p>
+          </div>
+          <div class="meta-row">
+            <span class="tag">FaridEx Labs</span>
+            <span class="tag">Feasibility Tool</span>
+          </div>
         </article>
-        <article class="glass" data-cat="products">
-          <h3>OmniUCP</h3>
-          <p>Closed campus collaboration concept for University of Central Punjab students under FaridEx Labs, designed around verified exchange and ephemeral interaction cards.</p>
-          <span class="tag">Product · Campus</span>
+
+        <article class="glass" data-cat="tools-frameworks">
+          <div>
+            <h3>The 5P Framework for Digital Products</h3>
+            <p>End-to-end product strategy model—Problem, Position, Plan, Product, Performance—demonstrated on the LearnNow EdTech case study (+40% 4-week completion, +25% 30-day retention, +28 pts NPS, +18% ARR).</p>
+          </div>
+          <div class="meta-row">
+            <span class="tag">Framework</span>
+            <span class="tag">Product Strategy</span>
+          </div>
         </article>
-        <article class="glass" data-cat="products">
-          <h3>ClinBrix</h3>
-          <p>On-demand specialist locum exchange and clinical space network concept for private hospitals and clinics.</p>
-          <span class="tag">Product · Healthcare</span>
+
+        <article class="glass" data-cat="tools-frameworks">
+          <div>
+            <h3>Product Feasibility &amp; Market Fit Matrix</h3>
+            <p>2x3 decision matrix and 1–10 scoring index balancing Market Fit Accelerators (Problem Impact, Market Gap, User Benefit, Switching Value) against Execution Friction (Competitor Retaliation, Technical Complexity, GTM Friction).</p>
+          </div>
+          <div class="meta-row">
+            <span class="tag">Framework</span>
+            <span class="tag">Market Fit</span>
+          </div>
         </article>
-        <article class="glass" data-cat="frameworks">
-          <h3>The Product Strategy Iceberg</h3>
-          <p>Diagnostic framework auditing validation metrics, unit economics, technical debt risk, and organizational alignment beneath visible product roadmaps[cite: 2].</p>
-          <span class="tag">Framework · Diagnostics</span>
+
+        <article class="glass" data-cat="tools-frameworks">
+          <div>
+            <h3>Strategic Value &amp; Resource Optimization Framework</h3>
+            <p>3x3 prioritization grid and scorecard ratio pitting Total Benefit (Impact, ROI, Onboarding Value) against Total Cost &amp; Risk Burden (Development Effort, Financial Load, Management Overhead) across five execution phases.</p>
+          </div>
+          <div class="meta-row">
+            <span class="tag">Framework</span>
+            <span class="tag">Prioritization</span>
+          </div>
         </article>
-        <article class="glass" data-cat="frameworks">
-          <h3>Portfolio Operations (SVRO) &amp; 5P’s Framework</h3>
-          <p>Asset-allocation auditing for early-stage portfolios and a structured Problem → Position → Plan → Product → Performance framework[cite: 2].</p>
-          <span class="tag">Framework · Strategy</span>
+
+        <article class="glass" data-cat="tools-frameworks">
+          <div>
+            <h3>The Product Strategy Iceberg Framework</h3>
+            <p>Diagnostic lens separating the visible 10% tip (features, UI, surface feedback) from the submerged 90% base across Market &amp; Problem Validation, Product Optimization &amp; Unit Economics, Technical Debt &amp; Architecture, and Strategic Alignment &amp; Vision.</p>
+          </div>
+          <div class="meta-row">
+            <span class="tag">Framework</span>
+            <span class="tag">Product Diagnostics</span>
+          </div>
         </article>
-        <article class="glass" data-cat="frameworks">
-          <h3>Regional Expansion Strategy (Bykea)</h3>
-          <p>MECE-structured weighted-scoring model evaluating metropolitan expansion across demand density, transit gaps, and asset-utilization constraints[cite: 2].</p>
-          <span class="tag">Case Study · Mobility</span>
+
+        <article class="glass" data-cat="tools-frameworks">
+          <div>
+            <h3>Strategic Product Maturity Pyramid</h3>
+            <p>Five-level pre-build readiness ladder—Market Readiness, User Readiness, Problem Readiness, Solution Readiness, and Growth Readiness—ensuring each foundation is validated before scaling.</p>
+          </div>
+          <div class="meta-row">
+            <span class="tag">Framework</span>
+            <span class="tag">Readiness</span>
+          </div>
+        </article>
+
+        <article class="glass" data-cat="tools-frameworks">
+          <div>
+            <h3>D-OPS: Divergence-Based Operational Performance System</h3>
+            <p>Flow-network and vector-field framework using discrete/continuous divergence, robust z-score anomaly tiers, persistence escalation, and Little's Law to detect and quantify leakage and bottlenecks across funnels and supply chains.</p>
+          </div>
+          <div class="meta-row">
+            <span class="tag">Operations Research</span>
+            <span class="tag">Flow Analytics</span>
+          </div>
+        </article>
+
+        <article class="glass" data-cat="case-studies">
+          <div>
+            <h3>Portfolio Operations (SVRO)</h3>
+            <p>Structured asset-allocation and operational diagnostic approach evaluating portfolio performance, bottlenecks, and capital efficiency across ventures.</p>
+          </div>
+          <div class="meta-row">
+            <span class="tag">Portfolio Operations</span>
+            <span class="tag">Diagnostics</span>
+          </div>
+        </article>
+
+        <article class="glass" data-cat="case-studies">
+          <div>
+            <h3>Scaling Bykea: Regional to National Expansion</h3>
+            <p>42-month phased expansion blueprint (Faisalabad, Multan, Lahore, Rawalpindi/Islamabad, Peshawar) evaluating city entry sequencing, unit economics, risk controls, and a $6M capital plan targeting 8M users and $20M Year 3 revenue.</p>
+          </div>
+          <div class="meta-row">
+            <span class="tag">Case Study</span>
+            <span class="tag">Mobility &amp; Logistics</span>
+          </div>
+        </article>
+
+        <article class="glass" data-cat="case-studies">
+          <div>
+            <h3>Daraz vs. Amazon in Pakistan's E-Commerce</h3>
+            <p>Competitive and operational comparison examining Daraz's local logistics, cash-on-delivery reach, and domestic scale against Amazon's cross-border catalog, authenticity trust, and export/fintech dynamics.</p>
+          </div>
+          <div class="meta-row">
+            <span class="tag">Case Study</span>
+            <span class="tag">E-Commerce</span>
+          </div>
+        </article>
+
+        <article class="glass" data-cat="case-studies">
+          <div>
+            <h3>Pakistan's Hyperlocal Information Gap</h3>
+            <p>Product case study addressing real-time neighborhood utility and availability gaps through geofenced Q&amp;A, time-weighted incentives, multi-layer verification, community circles, and neighbourhood-by-neighbourhood rollout.</p>
+          </div>
+          <div class="meta-row">
+            <span class="tag">Product Case Study</span>
+            <span class="tag">Hyperlocal Utility</span>
+          </div>
+        </article>
+
+        <article class="glass" data-cat="case-studies">
+          <div>
+            <h3>Pakistani SaaS Export Growth Strategy ($500M to $2B)</h3>
+            <p>Four-year export growth roadmap focusing on vertical SaaS, dual-track entry into UAE/UK ahead of US expansion, shifting spending balance toward sales/marketing and customer success, and GTM/incubator recommendations.</p>
+          </div>
+          <div class="meta-row">
+            <span class="tag">Case Study</span>
+            <span class="tag">SaaS Growth</span>
+          </div>
         </article>
       </div>
     </div>
