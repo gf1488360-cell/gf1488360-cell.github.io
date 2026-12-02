@@ -1,0 +1,14 @@
+# Ghulam Farid Ibtisam
+
+> Ghulam Farid Ibtisam (also known as Ghulam Farid) is a business management and product strategist based in Lahore, Pakistan. Co-founder and Managing Director of BizzProbe; BS Data Science student at the University of Central Punjab.
+
+## Pages
+- [About](https://gf1488360-cell.github.io/): overview, approach and focus areas
+- [Education](https://gf1488360-cell.github.io/education.html): BS Data Science at UCP, ICS at ILM College
+- [Skills](https://gf1488360-cell.github.io/skills.html): strategy, operations, financial and analytics skills; certifications
+- [Experience](https://gf1488360-cell.github.io/experience.html): BizzProbe, Stratagem Ventures, independent product analysis, internships, BEC UCP
+- [Projects](https://gf1488360-cell.github.io/projects.html): RevenuePilot, D-OPS, 5P Framework, case studies
+- [Connect](https://gf1488360-cell.github.io/connect.html): contact details
+
+## Profiles
+- [LinkedIn](https://www.linkedin.com/in/ghulam-farid-29514a336/)
