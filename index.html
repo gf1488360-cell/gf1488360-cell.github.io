@@ -3,1449 +3,277 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Ghulam Farid· Executive Management &amp; Product Analyst</title>
+  <title>Ghulam Farid — About | Business Management &amp; Product Strategist</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <style>
-    /* ----- RESET & VARIABLES (FaridStrategy Premium System) ----- */
     * { margin: 0; padding: 0; box-sizing: border-box; }
     :root {
-      --primary-navy: #081F63;
-      --royal-blue: #007BFF;
-      --sky-blue: #29A8FF;
-      --white: #FFFFFF;
-      --bg-soft: #F7F9FC;
-      --bg-white: #FFFFFF;
-      --divider: #EEF3F8;
-      --card-border: #DCE5EF;
-      --text-primary: #0D1B2A;
-      --text-secondary: #5B677A;
-      --text-disabled: #9CA3AF;
-      --success: #0FBF8C;
-      --warning: #FFB547;
-      --error: #EF4444;
-      --info: #3B82F6;
-      --glass-bg: rgba(255,255,255,0.12);
-      --glass-border: rgba(255,255,255,0.35);
-      --shadow-card: 0 15px 40px rgba(8,31,99,0.08);
-      --shadow-hover: 0 25px 70px rgba(8,31,99,0.18);
-      --shadow-nav: 0 10px 25px rgba(8,31,99,0.08);
-      --radius-card: 24px;
-      --radius-btn: 14px;
-      --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-      --max-width: 1280px;
-      --content-width: 1180px;
-      --section-pad: 140px 0;
-      --container-pad: 32px;
+      --primary-navy: #081F63; --royal-blue: #007BFF; --sky-blue: #29A8FF;
+      --white: #FFFFFF; --bg-soft: #F7F9FC; --divider: #EEF3F8; --card-border: #DCE5EF;
+      --text-primary: #0D1B2A; --text-secondary: #5B677A;
+      --glass-bg: rgba(255,255,255,0.74); --glass-border: rgba(255,255,255,0.65);
+      --shadow-card: 0 15px 40px rgba(8,31,99,0.08); --shadow-nav: 0 10px 25px rgba(8,31,99,0.08);
+      --radius-card: 24px; --radius-btn: 14px; --transition: all 0.25s cubic-bezier(0.16,1,0.3,1);
     }
-    * { cursor: none !important; }
+    html { scroll-behavior: smooth; }
     body {
-      font-family: 'Inter', sans-serif;
-      background: var(--bg-soft);
-      color: var(--text-primary);
-      line-height: 1.6;
-      scroll-behavior: smooth;
-      overflow-x: hidden;
-      background-image: radial-gradient(circle at 20% 30%, rgba(41,168,255,0.03) 0%, transparent 60%),
-                        radial-gradient(circle at 80% 70%, rgba(0,123,255,0.04) 0%, transparent 50%);
+      font-family: 'Inter', sans-serif; background: var(--bg-soft); color: var(--text-primary);
+      line-height: 1.65; overflow-x: hidden; min-height: 100vh;
+      background-image: radial-gradient(circle at 20% 25%, rgba(41,168,255,0.06) 0%, transparent 55%),
+                        radial-gradient(circle at 80% 75%, rgba(0,123,255,0.06) 0%, transparent 55%);
       background-attachment: fixed;
     }
-    .container {
-      max-width: var(--max-width);
-      margin: 0 auto;
-      padding: 0 var(--container-pad);
-      position: relative;
-    }
-    @media (max-width: 768px) {
-      .container { padding: 0 20px; text-align: center; }
-    }
-    h1, h2, h3, h4, h5, h6 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-      color: var(--text-primary);
-    }
-    .section-label {
-      font-size: 0.7rem;
-      letter-spacing: 4px;
-      text-transform: uppercase;
-      font-weight: 700;
-      display: inline-block;
-      color: var(--royal-blue);
-      margin-bottom: 12px;
-      position: relative;
-    }
-    .section-label::after {
-      content: '';
-      display: block;
-      width: 40px;
-      height: 2px;
-      background: var(--royal-blue);
-      margin-top: 6px;
-    }
-    @media (max-width: 768px) {
-      .section-label::after { margin: 6px auto 0; }
-    }
-    .section-title {
-      font-size: 2.6rem;
-      font-weight: 700;
-      margin-bottom: 18px;
-      line-height: 1.2;
-      color: var(--text-primary);
-    }
-    @media (max-width: 768px) {
-      .section-title { font-size: 1.9rem; text-align: center; }
-    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; position: relative; }
+    h1, h2, h3, h4 { font-family: 'Space Grotesk', sans-serif; font-weight: 600; color: var(--text-primary); line-height: 1.2; }
+    a, button { touch-action: manipulation; }
 
-    /* ----- CUSTOM CURSOR ----- */
-    #customCursor {
-      width: 10px; height: 10px;
-      background: var(--royal-blue);
-      border-radius: 50%;
-      position: fixed;
-      pointer-events: none;
-      z-index: 99999;
-      transform: translate(-50%, -50%);
-      transition: width 0.2s, height 0.2s, background 0.2s;
-      box-shadow: 0 0 20px rgba(0,123,255,0.3);
-    }
-    #customCursorRing {
-      width: 40px; height: 40px;
-      border: 1.5px solid rgba(0,123,255,0.25);
-      border-radius: 50%;
-      position: fixed;
-      pointer-events: none;
-      z-index: 99998;
-      transform: translate(-50%, -50%);
-      transition: transform 0.08s ease-out, width 0.3s, height 0.3s, border-color 0.3s, background 0.3s;
-    }
-    .hovered-node #customCursor { width: 16px; height: 16px; background: var(--sky-blue); box-shadow: 0 0 30px rgba(41,168,255,0.6); }
-    .hovered-node #customCursorRing { width: 60px; height: 60px; border-color: var(--royal-blue); background: rgba(0,123,255,0.06); }
+    #three-canvas, #three-overlay { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 0; pointer-events: none; }
+    #three-overlay { background: radial-gradient(ellipse at center, rgba(247,249,252,0.14) 0%, rgba(247,249,252,0.68) 100%); }
 
-    /* ----- THREE CANVAS & OVERLAY ----- */
-    #three-canvas {
-      position: fixed;
-      top: 0; left: 0;
-      width: 100vw; height: 100vh;
-      z-index: 1;
-      pointer-events: none;
-    }
-    #three-overlay {
-      position: fixed;
-      top: 0; left: 0;
-      width: 100vw; height: 100vh;
-      z-index: 1;
-      pointer-events: none;
-      background: radial-gradient(ellipse at center, rgba(247,249,252,0.1) 0%, rgba(247,249,252,0.5) 100%);
-    }
+    .top-bar { position: relative; z-index: 1002; background: rgba(8,31,99,0.94); color: var(--white); font-size: 0.62rem; font-weight: 600; letter-spacing: 2px; padding: 9px 0; text-align: center; }
+    .main-nav { position: sticky; top: 0; z-index: 1000; background: rgba(255,255,255,0.84); backdrop-filter: blur(18px); padding: 13px 0; border-bottom: 1px solid var(--card-border); box-shadow: var(--shadow-nav); }
+    .nav-wrapper { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .brand-link { text-decoration: none; display: block; min-width: 0; }
+    .logo-name { font-size: 1.35rem; font-weight: 700; font-family: 'Space Grotesk', sans-serif; color: var(--primary-navy); white-space: nowrap; }
+    .logo-title { font-size: 0.56rem; letter-spacing: 1.6px; color: var(--text-secondary); text-transform: uppercase; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-    /* ----- AMBIENT GLOW ----- */
-    .ambient-glow {
-      position: fixed;
-      width: 60vw; height: 60vw;
-      border-radius: 50%;
-      pointer-events: none;
-      z-index: 1;
-      filter: blur(150px);
-      opacity: 0.06;
-      mix-blend-mode: screen;
-      transition: transform 2s cubic-bezier(0.16,1,0.3,1);
-    }
-    #glow1 { top: -20vw; left: -10vw; background: radial-gradient(circle, var(--sky-blue), transparent 70%); }
-    #glow2 { bottom: -10vw; right: -10vw; background: radial-gradient(circle, var(--royal-blue), transparent 70%); }
+    .nav-list { display: flex; list-style: none; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .nav-list a { text-decoration: none; font-size: 0.84rem; font-weight: 600; color: var(--text-primary); padding: 7px 12px; border-radius: 9px; transition: var(--transition); white-space: nowrap; }
+    .nav-list a:hover, .nav-list a.active { color: var(--white); background: linear-gradient(135deg, var(--primary-navy), var(--royal-blue)); }
+    .nav-cta { background: linear-gradient(135deg, var(--primary-navy), var(--royal-blue)); color: var(--white); padding: 10px 18px; text-decoration: none; font-weight: 700; font-size: 0.78rem; border-radius: var(--radius-btn); white-space: nowrap; transition: var(--transition); }
+    .nav-cta:hover { transform: translateY(-1px); }
 
-    /* ----- LAYERS ----- */
-    nav, section, footer { position: relative; z-index: 2; }
+    .mobile-toggle { display: none; flex-direction: column; justify-content: center; gap: 5px; width: 42px; height: 42px; background: rgba(255,255,255,0.8); border: 1px solid var(--card-border); border-radius: 10px; cursor: pointer; flex-shrink: 0; }
+    .mobile-toggle span { width: 20px; height: 2px; background: var(--text-primary); margin: 0 auto; }
+    @media (max-width: 1024px) { .nav-list, .nav-cta { display: none; } .mobile-toggle { display: flex; } }
 
-    /* ----- TOP BAR ----- */
-    .top-bar {
-      background: rgba(8,31,99,0.85);
-      backdrop-filter: blur(12px);
-      color: var(--white);
-      font-size: 0.6rem;
-      font-weight: 600;
-      letter-spacing: 2.5px;
-      padding: 10px 0;
-      text-align: center;
-      border-bottom: 1px solid rgba(255,255,255,0.08);
-      position: relative;
-      z-index: 1001;
-    }
+    .mobile-drawer { display: none; position: fixed; inset: 0; background: rgba(255,255,255,0.98); backdrop-filter: blur(24px); z-index: 2000; justify-content: center; align-items: center; padding: 24px; }
+    .mobile-drawer.open { display: flex; }
+    .mobile-drawer ul { list-style: none; text-align: center; width: 100%; max-width: 360px; }
+    .mobile-drawer li { margin: 12px 0; }
+    .mobile-drawer a { display: block; padding: 10px; text-decoration: none; font-family: 'Space Grotesk', sans-serif; font-size: 1.4rem; font-weight: 600; color: var(--text-primary); border-radius: 12px; }
+    .mobile-drawer a:hover, .mobile-drawer a.active { color: var(--royal-blue); background: rgba(0,123,255,0.07); }
+    .close-drawer { position: absolute; top: 20px; right: 20px; width: 44px; height: 44px; border-radius: 50%; background: var(--bg-soft); border: 1px solid var(--card-border); font-size: 1.3rem; color: var(--text-primary); cursor: pointer; }
 
-    /* ----- NAVIGATION (glass sticky) ----- */
-    .main-nav {
-      position: sticky;
-      top: 0;
-      background: rgba(255,255,255,0.72);
-      backdrop-filter: blur(20px);
-      z-index: 1000;
-      padding: 16px 0;
-      border-bottom: 1px solid rgba(255,255,255,0.35);
-      box-shadow: var(--shadow-nav);
-    }
-    .nav-wrapper {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .logo-name {
-      font-size: 1.5rem;
-      font-weight: 700;
-      font-family: 'Space Grotesk', sans-serif;
-      color: var(--primary-navy);
-      line-height: 1;
-    }
-    .logo-title {
-      font-size: 0.5rem;
-      letter-spacing: 2.5px;
-      color: var(--text-secondary);
-      text-transform: uppercase;
-      margin-top: 3px;
-      font-weight: 600;
-    }
-    .nav-list {
-      display: flex;
-      list-style: none;
-      gap: 32px;
-      align-items: center;
-    }
-    .nav-list a {
-      text-decoration: none;
-      font-size: 0.8rem;
-      font-weight: 500;
-      color: var(--text-primary);
-      transition: var(--transition);
-      position: relative;
-    }
-    .nav-list a::after {
-      content: '';
-      position: absolute;
-      bottom: -4px;
-      left: 0;
-      width: 0;
-      height: 1.5px;
-      background: var(--royal-blue);
-      transition: var(--transition);
-    }
-    .nav-list a:hover::after { width: 100%; }
-    .nav-list a:hover { color: var(--royal-blue); }
-    .nav-cta {
-      background: linear-gradient(135deg, var(--primary-navy), var(--royal-blue));
-      color: var(--white);
-      padding: 12px 28px;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 0.75rem;
-      border-radius: var(--radius-btn);
-      transition: var(--transition);
-      border: none;
-      box-shadow: 0 4px 15px rgba(0,123,255,0.2);
-    }
-    .nav-cta:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 30px rgba(0,123,255,0.35);
-    }
-    .mobile-toggle { display: none; flex-direction: column; gap: 6px; background: none; border: none; cursor: pointer; }
-    .mobile-toggle span { width: 26px; height: 2px; background: var(--text-primary); transition: var(--transition); }
-    @media (max-width: 900px) {
-      .nav-list { display: none; }
-      .mobile-toggle { display: flex; }
-      .nav-cta { display: none; }
-    }
+    main { position: relative; z-index: 2; padding: 48px 0 80px; }
+    .label { font-size: 0.72rem; letter-spacing: 3px; text-transform: uppercase; font-weight: 700; color: var(--royal-blue); margin-bottom: 10px; display: block; }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr 0.85fr; gap: 28px; align-items: stretch; margin-bottom: 28px; }
+    @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } }
 
-    /* ----- HERO (split 55/45) ----- */
-    .hero {
-      padding: 120px 0 90px;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      background: radial-gradient(ellipse at 70% 50%, rgba(41,168,255,0.04) 0%, transparent 60%);
-    }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.3fr 0.7fr;
-      gap: 60px;
-      align-items: center;
-    }
-    @media (max-width: 900px) {
-      .hero-grid { grid-template-columns: 1fr; gap: 40px; text-align: center; }
-    }
-    .hero-title {
-      font-size: 3.8rem;
-      font-weight: 700;
-      line-height: 1.1;
-      color: var(--text-primary);
-      min-height: 1.3em;
-    }
-    .hero-title .highlight { color: var(--royal-blue); }
-    .hero-title .typing-cursor {
-      display: inline-block;
-      width: 4px;
-      height: 0.85em;
-      background-color: var(--royal-blue);
-      margin-left: 2px;
-      vertical-align: middle;
-      animation: blink 0.75s step-end infinite;
-    }
-    @keyframes blink { from, to { background-color: transparent; } 50% { background-color: var(--royal-blue); } }
-    .hero-role {
-      font-size: 1.2rem;
-      font-weight: 500;
-      color: var(--royal-blue);
-      margin-top: 8px;
-      letter-spacing: 1px;
-      opacity: 0;
-      transition: opacity 0.8s ease;
-    }
-    .hero-role.visible { opacity: 1; }
-    .hero-description {
-      color: var(--text-secondary);
-      font-size: 1.05rem;
-      margin: 24px 0 35px;
-      max-width: 560px;
-      line-height: 1.7;
-      opacity: 0;
-      transform: translateY(10px);
-      transition: opacity 0.8s ease, transform 0.8s ease;
-    }
-    .hero-description.visible { opacity: 1; transform: translateY(0); }
-    @media (max-width: 900px) { .hero-description { max-width: 100%; } }
-    .btn-group {
-      display: flex;
-      gap: 16px;
-      flex-wrap: wrap;
-      opacity: 0;
-      transition: opacity 0.8s ease 0.4s;
-    }
-    .btn-group.visible { opacity: 1; }
-    @media (max-width: 900px) { .btn-group { justify-content: center; } }
-    .btn-primary {
-      background: linear-gradient(135deg, var(--primary-navy), var(--royal-blue));
-      color: var(--white);
-      padding: 14px 34px;
-      font-weight: 700;
-      text-decoration: none;
-      font-size: 0.85rem;
-      transition: var(--transition);
-      border-radius: var(--radius-btn);
-      border: none;
-      box-shadow: 0 4px 20px rgba(0,123,255,0.25);
-    }
-    .btn-primary:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 8px 35px rgba(0,123,255,0.35);
-    }
-    .btn-outline {
-      border: 1.5px solid var(--royal-blue);
-      color: var(--royal-blue);
-      padding: 14px 34px;
-      font-weight: 600;
-      text-decoration: none;
-      font-size: 0.85rem;
-      transition: var(--transition);
-      border-radius: var(--radius-btn);
-      background: transparent;
-    }
-    .btn-outline:hover {
-      background: var(--royal-blue);
-      color: var(--white);
-      box-shadow: 0 8px 30px rgba(0,123,255,0.2);
-    }
+    .glass { background: var(--glass-bg); backdrop-filter: blur(18px); border: 1px solid var(--glass-border); border-radius: var(--radius-card); padding: 28px; box-shadow: var(--shadow-card); }
+    .hero-card { padding: 34px 30px; border-left: 4px solid var(--royal-blue); }
+    h1 { font-size: clamp(1.85rem, 3.6vw, 2.85rem); margin-bottom: 12px; }
+    h1 span { color: var(--royal-blue); }
+    .role-line { font-weight: 600; color: var(--primary-navy); margin-bottom: 16px; font-size: 0.98rem; }
+    .lead { color: var(--text-secondary); margin-bottom: 14px; font-size: 0.96rem; }
 
-    /* ----- MATRIX CARD (glass) ----- */
-    .matrix-card {
-      background: var(--glass-bg);
-      backdrop-filter: blur(20px);
-      border: 1px solid var(--glass-border);
-      padding: 32px 30px;
-      border-radius: var(--radius-card);
-      transition: var(--transition);
-      text-align: left;
-      box-shadow: var(--shadow-card);
-      border-left: 3px solid var(--royal-blue);
-    }
-    .matrix-card:hover {
-      border-color: rgba(0,123,255,0.3);
-      box-shadow: var(--shadow-hover);
-      transform: translateY(-4px);
-    }
-    .matrix-title {
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 2.5px;
-      margin-bottom: 22px;
-      color: var(--text-secondary);
-      font-weight: 600;
-    }
-    .matrix-row {
-      display: flex;
-      gap: 18px;
-      align-items: flex-start;
-      margin-bottom: 18px;
-    }
-    .matrix-row:last-child { margin-bottom: 0; }
-    .matrix-num {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.5rem;
-      color: var(--royal-blue);
-      border-bottom: 2px solid var(--divider);
-      padding-bottom: 2px;
-      min-width: 40px;
-    }
-    .matrix-meta h4 { font-size: 1rem; font-weight: 600; color: var(--text-primary); }
-    .matrix-meta p { font-size: 0.82rem; color: var(--text-secondary); margin-top: 4px; }
+    .btn-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+    .btn-p { background: linear-gradient(135deg, var(--primary-navy), var(--royal-blue)); color: var(--white); text-decoration: none; padding: 12px 22px; border-radius: var(--radius-btn); font-weight: 700; font-size: 0.85rem; display: inline-flex; align-items: center; gap: 8px; }
+    .btn-o { border: 1.5px solid var(--royal-blue); color: var(--royal-blue); text-decoration: none; padding: 11px 20px; border-radius: var(--radius-btn); font-weight: 600; font-size: 0.85rem; background: rgba(255,255,255,0.72); display: inline-flex; align-items: center; gap: 8px; }
 
-    /* ----- STATS (glass strip) ----- */
-    .stats-section {
-      padding: 70px 0;
-      border-top: 1px solid var(--divider);
-      border-bottom: 1px solid var(--divider);
-      background: rgba(255,255,255,0.5);
-      backdrop-filter: blur(12px);
-    }
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(3,1fr);
-      gap: 40px;
-      text-align: center;
-    }
-    .stat-card .number {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 2.8rem;
-      font-weight: 700;
-      color: var(--primary-navy);
-    }
-    .stat-card .number .counter { display: inline-block; }
-    .stat-card .label {
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 1.5px;
-      color: var(--text-primary);
-      font-weight: 600;
-      margin-top: 6px;
-    }
-    .stat-card .sub { font-size: 0.8rem; color: var(--text-secondary); margin-top: 4px; }
-    @media (max-width: 768px) {
-      .stats-grid { grid-template-columns: 1fr; gap: 30px; }
-      .stat-card { border-bottom: 1px solid var(--divider); padding-bottom: 20px; }
-      .stat-card:last-child { border-bottom: none; }
-    }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 24px; }
+    @media (max-width: 860px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
 
-    /* ----- COMPETENCIES ----- */
-    .competency-section { padding: var(--section-pad); }
-    .competency-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 70px;
-      margin-top: 40px;
-    }
-    @media (max-width: 900px) { .competency-grid { grid-template-columns: 1fr; gap: 40px; } }
-    .benchmark-row { margin-bottom: 28px; }
-    .benchmark-row:last-child { margin-bottom: 0; }
-    .benchmark-labels {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--text-primary);
-    }
-    .benchmark-bar {
-      background: rgba(0,0,0,0.05);
-      height: 6px;
-      border-radius: 4px;
-      margin-top: 6px;
-      position: relative;
-      overflow: hidden;
-    }
-    .benchmark-fill {
-      height: 100%;
-      border-radius: 4px;
-      background: linear-gradient(90deg, var(--royal-blue), var(--sky-blue));
-      width: 0;
-      transition: width 2.2s cubic-bezier(0.16,1,0.3,1);
-    }
-    .advantage-card {
-      background: var(--glass-bg);
-      backdrop-filter: blur(15px);
-      padding: 32px 30px;
-      border-left: 3px solid var(--royal-blue);
-      border-top: 1px solid var(--glass-border);
-      border-radius: var(--radius-card);
-      transition: var(--transition);
-      margin-bottom: 20px;
-      box-shadow: var(--shadow-card);
-    }
-    .advantage-card:last-child { margin-bottom: 0; }
-    .advantage-card:hover {
-      border-left-color: var(--sky-blue);
-      transform: translateX(6px);
-      box-shadow: var(--shadow-hover);
-    }
-    .advantage-card h3 { font-size: 1.3rem; margin-bottom: 10px; color: var(--text-primary); }
-    .advantage-card p { font-size: 0.9rem; color: var(--text-secondary); }
+    .glass h3 { font-size: 1.15rem; margin-bottom: 10px; }
+    .glass p, .glass li { font-size: 0.92rem; color: var(--text-secondary); }
+    .glass ul { padding-left: 18px; margin-top: 8px; }
+    .glass li { margin-bottom: 6px; }
+    .card-link { display: inline-block; margin-top: 12px; color: var(--royal-blue); font-weight: 600; text-decoration: none; font-size: 0.88rem; }
 
-    /* ----- SERVICES (glass grid) ----- */
-    .services-section {
-      padding: var(--section-pad);
-      border-top: 1px solid var(--divider);
-      background: rgba(255,255,255,0.3);
-    }
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(3,1fr);
-      gap: 24px;
-      margin-top: 40px;
-    }
-    @media (max-width: 900px) { .services-grid { grid-template-columns: repeat(2,1fr); } }
-    @media (max-width: 600px) { .services-grid { grid-template-columns: 1fr; } }
-    .service-card {
-      background: var(--glass-bg);
-      backdrop-filter: blur(15px);
-      border: 1px solid var(--glass-border);
-      padding: 30px 26px;
-      border-radius: var(--radius-card);
-      transition: var(--transition);
-      text-align: left;
-      box-shadow: var(--shadow-card);
-      border-bottom: 3px solid transparent;
-    }
-    .service-card:hover {
-      border-color: var(--sky-blue);
-      border-bottom-color: var(--royal-blue);
-      transform: translateY(-6px);
-      box-shadow: var(--shadow-hover);
-    }
-    .service-card .icon {
-      color: var(--royal-blue);
-      font-size: 1.4rem;
-      margin-bottom: 14px;
-      display: block;
-    }
-    .service-card h4 { color: var(--text-primary); font-size: 1.05rem; font-weight: 600; margin-bottom: 10px; }
-    .service-card p { color: var(--text-secondary); font-size: 0.85rem; line-height: 1.6; }
-    .service-divider {
-      grid-column: 1 / -1;
-      text-align: center;
-      padding: 40px 0 10px;
-      border-top: 1px solid var(--divider);
-      color: var(--text-secondary);
-      font-size: 0.7rem;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      font-weight: 600;
-    }
+    footer { position: relative; z-index: 2; background: var(--primary-navy); color: var(--white); padding: 42px 0 24px; font-size: 0.85rem; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; }
+    @media (max-width: 768px) { .footer-grid { grid-template-columns: 1fr; } }
+    .footer-grid a { color: rgba(255,255,255,0.78); text-decoration: none; display: block; margin-bottom: 8px; }
+    .footer-grid a:hover { color: var(--sky-blue); }
+    .footer-bottom { margin-top: 24px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.12); text-align: center; font-size: 0.74rem; color: rgba(255,255,255,0.55); }
 
-    /* ----- SECTORS ----- */
-    .sectors-container { margin-top: 50px; padding-top: 40px; border-top: 1px solid var(--divider); }
-    .sectors-grid {
-      display: grid;
-      grid-template-columns: repeat(4,1fr);
-      gap: 20px;
-      margin-top: 25px;
-    }
-    @media (max-width: 900px) { .sectors-grid { grid-template-columns: repeat(2,1fr); } }
-    @media (max-width: 500px) { .sectors-grid { grid-template-columns: 1fr; } }
-    .sector-tag {
-      background: rgba(255,255,255,0.5);
-      backdrop-filter: blur(10px);
-      border: 1px solid var(--glass-border);
-      padding: 18px;
-      border-radius: var(--radius-card);
-      text-align: center;
-      font-size: 0.85rem;
-      font-weight: 500;
-      color: var(--text-primary);
-      transition: var(--transition);
-      box-shadow: var(--shadow-card);
-    }
-    .sector-tag i { display: block; margin-bottom: 8px; color: var(--royal-blue); font-size: 1.2rem; }
-    .sector-tag:hover {
-      border-color: var(--royal-blue);
-      background: rgba(255,255,255,0.8);
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-hover);
-    }
-
-    /* ----- PROJECTS ----- */
-    .projects-section { padding: var(--section-pad); border-top: 1px solid var(--divider); }
-    .projects-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 40px;
-      margin-top: 40px;
-    }
-    @media (max-width: 750px) { .projects-grid { grid-template-columns: 1fr; } }
-    .project-card {
-      background: var(--glass-bg);
-      backdrop-filter: blur(15px);
-      border: 1px solid var(--glass-border);
-      padding: 40px 36px;
-      border-radius: var(--radius-card);
-      transition: var(--transition);
-      position: relative;
-      overflow: hidden;
-      text-align: left;
-      box-shadow: var(--shadow-card);
-    }
-    .project-card::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0;
-      width: 100%;
-      height: 3px;
-      background: linear-gradient(90deg, var(--royal-blue), var(--sky-blue));
-    }
-    .project-card:hover {
-      border-color: rgba(0,123,255,0.3);
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-hover);
-    }
-    .project-card h3 { font-size: 1.5rem; margin-bottom: 12px; }
-    .project-card p { font-size: 0.92rem; color: var(--text-secondary); margin-bottom: 22px; line-height: 1.7; }
-    .project-link {
-      color: var(--royal-blue);
-      font-weight: 600;
-      text-decoration: none;
-      font-size: 0.85rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      transition: var(--transition);
-    }
-    .project-link:hover { gap: 18px; color: var(--primary-navy); }
-
-    /* ----- PROFILE ----- */
-    .profile-section { padding: var(--section-pad); border-top: 1px solid var(--divider); }
-    .profile-content { max-width: 780px; margin: 0 auto; text-align: center; }
-    .profile-quote {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.8rem;
-      color: var(--text-primary);
-      font-weight: 500;
-      margin: 28px 0;
-      line-height: 1.5;
-      opacity: 0.9;
-    }
-    .profile-text {
-      font-size: 1.05rem;
-      color: var(--text-secondary);
-      margin-bottom: 20px;
-      text-align: left;
-      line-height: 1.8;
-    }
-    @media (max-width: 768px) { .profile-text { text-align: center; } }
-
-    /* ----- CONTACT (glass) ----- */
-    .contact-section {
-      padding: var(--section-pad);
-      border-top: 1px solid var(--divider);
-      background: rgba(255,255,255,0.3);
-    }
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 0.9fr 1.1fr;
-      gap: 70px;
-    }
-    @media (max-width: 850px) { .contact-grid { grid-template-columns: 1fr; gap: 40px; } }
-    .contact-details {
-      display: flex;
-      flex-direction: column;
-      gap: 24px;
-      margin-top: 30px;
-      text-align: left;
-    }
-    @media (max-width: 768px) { .contact-details { text-align: center; } }
-    .contact-item h4 {
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 1.5px;
-      color: var(--text-secondary);
-      font-weight: 600;
-    }
-    .contact-item p { font-size: 1.1rem; color: var(--text-primary); font-weight: 500; margin-top: 4px; }
-    .contact-form {
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-    }
-    .contact-form input, .contact-form textarea {
-      width: 100%;
-      padding: 16px 18px;
-      border: 1px solid var(--card-border);
-      font-family: 'Inter', sans-serif;
-      font-size: 0.9rem;
-      color: var(--text-primary);
-      background: var(--glass-bg);
-      backdrop-filter: blur(15px);
-      border-radius: var(--radius-card);
-      transition: var(--transition);
-    }
-    .contact-form input:focus, .contact-form textarea:focus {
-      outline: none;
-      border-color: var(--royal-blue);
-      box-shadow: 0 0 0 4px rgba(0,123,255,0.1);
-    }
-    .contact-form button {
-      background: linear-gradient(135deg, var(--primary-navy), var(--royal-blue));
-      color: var(--white);
-      border: none;
-      padding: 16px;
-      font-weight: 700;
-      font-size: 0.9rem;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      border-radius: var(--radius-btn);
-      transition: var(--transition);
-      cursor: pointer;
-      box-shadow: 0 4px 20px rgba(0,123,255,0.2);
-    }
-    .contact-form button:hover {
-      box-shadow: 0 8px 35px rgba(0,123,255,0.35);
-      transform: translateY(-2px);
-    }
-
-    /* ----- FOOTER (navy) ----- */
-    footer {
-      background: var(--primary-navy);
-      color: var(--white);
-      padding: 60px 0 30px;
-      font-size: 0.85rem;
-      border-top: 1px solid rgba(255,255,255,0.08);
-      position: relative;
-      z-index: 1001;
-    }
-    .footer-grid {
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 40px;
-      text-align: left;
-    }
-    @media (max-width: 768px) {
-      .footer-grid { flex-direction: column; align-items: center; text-align: center; }
-    }
-    .footer-links a {
-      color: rgba(255,255,255,0.7);
-      text-decoration: none;
-      display: block;
-      margin-bottom: 10px;
-      transition: var(--transition);
-      font-size: 0.85rem;
-    }
-    .footer-links a:hover { color: var(--sky-blue); }
-    .footer-bottom {
-      margin-top: 40px;
-      padding-top: 20px;
-      border-top: 1px solid rgba(255,255,255,0.08);
-      text-align: center;
-      font-size: 0.7rem;
-      color: rgba(255,255,255,0.4);
-      letter-spacing: 0.5px;
-    }
-
-    /* ----- MOBILE MENU (glass) ----- */
-    .mobile-menu-overlay {
-      position: fixed;
-      top: 0; left: 0;
-      width: 100%; height: 100%;
-      background: rgba(255,255,255,0.97);
-      backdrop-filter: blur(35px);
-      z-index: 2000;
-      display: none;
-      justify-content: center;
-      align-items: center;
-      opacity: 0;
-      transition: opacity 0.4s ease;
-    }
-    .mobile-menu-overlay.active { display: flex; opacity: 1; }
-    .mobile-menu-panel { text-align: center; position: relative; }
-    .close-menu {
-      position: absolute;
-      top: -70px; left: 0; right: 0;
-      margin: auto;
-      background: none;
-      border: none;
-      color: var(--text-primary);
-      font-size: 2rem;
-      cursor: pointer;
-      transition: var(--transition);
-    }
-    .close-menu:hover { color: var(--royal-blue); transform: rotate(90deg); }
-    .mobile-nav-list { list-style: none; }
-    .mobile-nav-list li {
-      margin-bottom: 28px;
-      transform: translateY(20px);
-      opacity: 0;
-      transition: all 0.4s cubic-bezier(0.16,1,0.3,1);
-    }
-    .mobile-menu-overlay.active .mobile-nav-list li { transform: translateY(0); opacity: 1; }
-    .mobile-nav-list li:nth-child(1) { transition-delay: 0.08s; }
-    .mobile-nav-list li:nth-child(2) { transition-delay: 0.12s; }
-    .mobile-nav-list li:nth-child(3) { transition-delay: 0.16s; }
-    .mobile-nav-list li:nth-child(4) { transition-delay: 0.20s; }
-    .mobile-nav-list li:nth-child(5) { transition-delay: 0.24s; }
-    .mobile-nav-list li:nth-child(6) { transition-delay: 0.28s; }
-    .mobile-nav-list a {
-      text-decoration: none;
-      font-size: 1.6rem;
-      font-family: 'Space Grotesk', sans-serif;
-      color: var(--text-primary);
-      transition: var(--transition);
-    }
-    .mobile-nav-list a:hover { color: var(--royal-blue); letter-spacing: 2px; }
-
-    /* ----- ANIMATIONS ----- */
-    .fade-up {
-      opacity: 0;
-      transform: translateY(40px);
-      transition: opacity 0.9s cubic-bezier(0.16,1,0.3,1), transform 0.9s cubic-bezier(0.16,1,0.3,1);
-    }
-    .fade-up.visible { opacity: 1; transform: translateY(0); }
-
-    /* ----- SCROLLBAR ----- */
-    ::-webkit-scrollbar { width: 6px; }
-    ::-webkit-scrollbar-track { background: var(--bg-soft); }
-    ::-webkit-scrollbar-thumb { background: var(--royal-blue); border-radius: 3px; }
-    ::-webkit-scrollbar-thumb:hover { background: var(--sky-blue); }
-
-    /* ----- FLOATING ORBS (ambient) ----- */
-    .floating-orb {
-      position: fixed;
-      border-radius: 50%;
-      pointer-events: none;
-      z-index: 0;
-      filter: blur(80px);
-      opacity: 0.04;
-      animation: floatOrb 8s infinite ease-in-out alternate;
-    }
-    .floating-orb:nth-child(1) { width: 40vw; height: 40vw; background: var(--sky-blue); top: 10%; left: -10%; animation-delay: 0s; }
-    .floating-orb:nth-child(2) { width: 35vw; height: 35vw; background: var(--royal-blue); bottom: 10%; right: -8%; animation-delay: -3s; }
-    .floating-orb:nth-child(3) { width: 30vw; height: 30vw; background: #4a8fe0; top: 50%; left: 50%; transform: translate(-50%,-50%); animation-delay: -6s; }
-    @keyframes floatOrb {
-      0% { transform: translate(0,0) scale(1); }
-      33% { transform: translate(60px,-80px) scale(1.3); }
-      66% { transform: translate(-40px,60px) scale(0.8); }
-      100% { transform: translate(30px,-30px) scale(1.2); }
+    @media (max-width: 520px) {
+      .container { padding: 0 16px; }
+      .top-bar { font-size: 0.54rem; letter-spacing: 1.2px; padding: 8px 6px; }
+      .logo-name { font-size: 1.18rem; }
+      .logo-title { font-size: 0.5rem; letter-spacing: 1px; }
+      .glass, .hero-card { padding: 20px; border-radius: 18px; }
+      main { padding: 32px 0 64px; }
+      .btn-row .btn-p, .btn-row .btn-o { width: 100%; justify-content: center; }
     }
   </style>
 </head>
 <body>
-  <!-- floating orbs -->
-  <div class="floating-orb"></div><div class="floating-orb"></div><div class="floating-orb"></div>
+  <div id="three-canvas"></div><div id="three-overlay"></div>
+  <div class="top-bar"><div class="container">ABOUT GHULAM FARID · BUSINESS MANAGEMENT &amp; PRODUCT STRATEGY · LAHORE, PAKISTAN</div></div>
 
-  <!-- custom cursor -->
-  <div id="customCursor"></div>
-  <div id="customCursorRing"></div>
-
-  <!-- three canvas -->
-  <div id="three-canvas"></div>
-  <div id="three-overlay"></div>
-
-  <!-- ambient glow -->
-  <div id="glow1" class="ambient-glow"></div>
-  <div id="glow2" class="ambient-glow"></div>
-
-  <!-- top bar -->
-  <div class="top-bar"><div class="container">CORPORATE STRATEGY · OPERATIONS · DIGITAL PRODUCT ANALYSIS</div></div>
-
-  <!-- nav -->
-  <nav class="main-nav">
+  <nav class="main-nav" aria-label="Primary Navigation">
     <div class="container nav-wrapper">
-      <div class="logo">
+      <a href="index.html" class="brand-link">
         <div class="logo-name">Ghulam Farid</div>
-        <div class="logo-title">Business Management &amp; Product Analyst</div>
-      </div>
+        <div class="logo-title">Business Management &amp; Product Strategist</div>
+      </a>
       <ul class="nav-list">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#competencies">Capabilities</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#profile">Profile</a></li>
-        <li><a href="#contact">Engage</a></li>
+        <li><a href="index.html" class="active">About</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="connect.html">Connect with me</a></li>
       </ul>
-      <a href="#contact" class="nav-cta">Initiate Analysis</a>
-      <button class="mobile-toggle" id="mobileToggle"><span></span><span></span><span></span></button>
+      <a href="connect.html" class="nav-cta">Connect with me</a>
+      <button class="mobile-toggle" id="openDrawer" aria-label="Open menu"><span></span><span></span><span></span></button>
     </div>
   </nav>
 
-  <!-- mobile menu -->
-  <div id="mobileMenuOverlay" class="mobile-menu-overlay">
-    <div class="mobile-menu-panel">
-      <button id="closeMobileMenu" class="close-menu"><i class="fas fa-times"></i></button>
-      <ul class="mobile-nav-list">
-        <li><a href="#home" class="mobile-link">Home</a></li>
-        <li><a href="#competencies" class="mobile-link">Capabilities</a></li>
-        <li><a href="#services" class="mobile-link">Services</a></li>
-        <li><a href="#projects" class="mobile-link">Projects</a></li>
-        <li><a href="#profile" class="mobile-link">Profile</a></li>
-        <li><a href="#contact" class="mobile-link">Engage</a></li>
-      </ul>
-    </div>
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <button class="close-drawer" id="closeDrawer" aria-label="Close menu"><i class="fas fa-times"></i></button>
+    <ul>
+      <li><a href="index.html" class="active">About</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="connect.html">Connect with me</a></li>
+    </ul>
   </div>
 
-  <!-- HERO -->
-  <section id="home" class="hero">
+  <main>
     <div class="container">
       <div class="hero-grid">
-        <div>
-          <h1 class="hero-title" id="heroTitle"><span class="typing-cursor"></span></h1>
-          <div class="hero-role" id="heroRole">Business Management &amp; Product Analyst</div>
-          <p class="hero-description" id="heroDesc">
-            I help C-suites and boards deconstruct complex business challenges, architect data-driven frameworks, and map sustainable value creation paths across emerging markets. Specializing in operational optimization, commercial analysis, and product-led positioning metrics.
+        <div class="glass hero-card">
+          <span class="label">About</span>
+          <h1>Ghulam Farid — <span>Business Management &amp; Product Strategist</span></h1>
+          <div class="role-line">Lahore, Pakistan · Rooted in Haveli Lakha</div>
+          <p class="lead">
+            I work at the intersection of business management, product strategy, and structured analytical thinking—helping teams clarify operating models, re-engineer workflows, and validate commercial viability before scaling.
           </p>
-          <div class="btn-group" id="heroBtns">
-            <a href="#contact" class="btn-primary">Initiate Analysis Portfolio</a>
-            <a href="#competencies" class="btn-outline">Core Benchmarks</a>
-          </div>
-        </div>
-        <div class="matrix-card">
-          <div class="matrix-title">Analytical Framework</div>
-          <div class="matrix-row">
-            <div class="matrix-num">01</div>
-            <div class="matrix-meta">
-              <h4>Diagnostic Discovery</h4>
-              <p>Hypothesis-driven analysis of operational &amp; financial data sets.</p>
-            </div>
-          </div>
-          <div class="matrix-row">
-            <div class="matrix-num">02</div>
-            <div class="matrix-meta">
-              <h4>Strategy &amp; Roadmap Formulation</h4>
-              <p>Capital asset allocation metrics, risk valuation modeling, and execution playbooks.</p>
-            </div>
-          </div>
-          <div class="matrix-row">
-            <div class="matrix-num">03</div>
-            <div class="matrix-meta">
-              <h4>Sustained Value Performance</h4>
-              <p>Structured problem-solving, performance monitoring, and course correction vectors.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- STATS -->
-  <section class="stats-section">
-    <div class="container">
-      <div class="stats-grid">
-        <div class="stat-card">
-          <div class="number"><span class="counter" data-target="20">0</span>+</div>
-          <div class="label">Analytical Engagements</div>
-          <div class="sub">Corporate strategy &amp; operational evaluation</div>
-        </div>
-        <div class="stat-card">
-          <div class="number"><span class="counter" data-target="30">0</span>+</div>
-          <div class="label">Strategic Case Studies</div>
-          <div class="sub">Due diligence, market entry, performance mapping</div>
-        </div>
-        <div class="stat-card">
-          <div class="number"><span class="counter" data-target="95">0</span>%</div>
-          <div class="label">Client Satisfaction Index</div>
-          <div class="sub">Measured via NPS and corporate ROI metrics</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- COMPETENCIES -->
-  <section id="competencies" class="competency-section">
-    <div class="container">
-      <div class="competency-grid">
-        <div class="fade-up">
-          <span class="section-label">Capabilities</span>
-          <h2 class="section-title">Core Management &amp; Product Benchmarks</h2>
-          <p style="color:var(--text-secondary);margin-bottom:30px;line-height:1.7;">
-            Leveraging a robust toolkit of management frameworks, advanced data science, and operational analysis architectures to isolate and deliver measurable institutional values.
+          <p class="lead">
+            My focus is managerial, strategic, and product-led execution rather than coding-heavy technical roles: turning operational friction and market signals into clear decisions and practical roadmaps.
           </p>
-          <div class="benchmark-row">
-            <div class="benchmark-labels"><span>Corporate Strategy &amp; Transaction Analysis</span><span>90%</span></div>
-            <div class="benchmark-bar"><div class="benchmark-fill" data-width="90%"></div></div>
-          </div>
-          <div class="benchmark-row">
-            <div class="benchmark-labels"><span>Operations &amp; Performance Optimization</span><span>88%</span></div>
-            <div class="benchmark-bar"><div class="benchmark-fill" data-width="88%"></div></div>
-          </div>
-          <div class="benchmark-row">
-            <div class="benchmark-labels"><span>Product Analytics &amp; Lifecycle Architecture</span><span>86%</span></div>
-            <div class="benchmark-bar"><div class="benchmark-fill" data-width="86%"></div></div>
+          <div class="btn-row">
+            <a href="projects.html" class="btn-p">Explore Projects <i class="fas fa-arrow-right"></i></a>
+            <a href="connect.html" class="btn-o">Connect with me</a>
           </div>
         </div>
-        <div class="fade-up" style="display:flex;flex-direction:column;justify-content:center;gap:20px;">
-          <div class="advantage-card">
-            <h3>Empirical Decision Making</h3>
-            <p>Every analysis is strictly grounded in quantitative metrics, deep-dive industry telemetry, and sector-wide indexing.</p>
-          </div>
-          <div class="advantage-card">
-            <h3>MECE Problem-Solving Structuring</h3>
-            <p>Rigorous breakdown of institutional friction points into isolated, mutually exclusive, and completely exhaustive analytical components.</p>
-          </div>
+
+        <div class="glass">
+          <span class="label">At a Glance</span>
+          <h3>Current Roles &amp; Direction</h3>
+          <p style="margin-bottom:14px;">Co-Founder &amp; Managing Director at <strong>BizzProbe</strong> and Fractional Product Analyst, alongside volunteer leadership as Strategic Director for <strong>BEC at UCP</strong>.</p>
+          <p style="margin-bottom:14px;">Pursuing a <strong>BS in Data Science</strong> at the University of Central Punjab (CGPA 3.83/4.00) to support structured business and product decisions.</p>
+          <p>Focused on product management, operational transformation, and building practical ventures in Pakistan.</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="glass">
+          <h3>How I Approach Problems</h3>
+          <ul>
+            <li><strong>MECE &amp; Structured Diagnostics:</strong> Breaking complex operational or product challenges into clear, mutually exclusive drivers.</li>
+            <li><strong>Viability Before Build:</strong> Stress-testing pricing, unit economics, and execution friction before committing resources.</li>
+            <li><strong>Practical Execution:</strong> Turning strategy into clear workflows, roadmaps, and measurable outcomes.</li>
+          </ul>
+        </div>
+        <div class="glass">
+          <h3>Core Focus Areas</h3>
+          <ul>
+            <li><strong>Business Process Re-engineering (BPR):</strong> Redesigning operating models and eliminating bottlenecks.</li>
+            <li><strong>Product Strategy &amp; Lifecycle:</strong> Positioning, prioritization, funnel/churn diagnostics, and GTM alignment.</li>
+            <li><strong>Venture &amp; Market Evaluation:</strong> Feasibility audits, competitive benchmarking, and growth roadmaps.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="glass">
+          <h3>Education</h3>
+          <p>BS in Data Science at UCP (Enrolled 2024 · Expected July 2028) and ICS at ILM College, Haveli Lakha.</p>
+          <a href="education.html" class="card-link">Read Education →</a>
+        </div>
+        <div class="glass">
+          <h3>Experience</h3>
+          <p>Venture leadership, consulting operations, product analysis, internships, and BEC UCP volunteership.</p>
+          <a href="experience.html" class="card-link">View Experience →</a>
+        </div>
+        <div class="glass">
+          <h3>Projects &amp; Skills</h3>
+          <p>RevenuePilot, OmniUCP, ClinBrix, and strategic frameworks alongside CV skills and certifications.</p>
+          <a href="projects.html" class="card-link">See Projects →</a>
         </div>
       </div>
     </div>
-  </section>
+  </main>
 
-  <!-- SERVICES -->
-  <section id="services" class="services-section">
-    <div class="container">
-      <div class="fade-up" style="text-align:center;">
-        <span class="section-label">Analysis Suite</span>
-        <h2 class="section-title">Management Analysis &amp; Product Strategy Portfolio</h2>
-        <p style="color:var(--text-secondary);max-width:650px;margin:0 auto;line-height:1.7;">
-          End‑to‑end structural evaluation and framework execution supporting corporate leaders and institutional partners.
-        </p>
-      </div>
-      <div class="services-grid fade-up">
-        <div class="service-card">
-          <span class="icon"><i class="fas fa-chess-queen"></i></span>
-          <h4>Business Strategy &amp;  Transformation</h4>
-          <p>Evaluating and engineering comprehensive operational frameworks to identify market upside and accelerate business model scaling.</p>
-        </div>
-        <div class="service-card">
-          <span class="icon"><i class="fas fa-industry"></i></span>
-          <h4>Operational Excellence &amp; Process Optimization</h4>
-          <p>Utilizing data mapping, digital workflows, and performance tracking to streamline overhead and maximize efficiency.</p>
-        </div>
-        <div class="service-card">
-          <span class="icon"><i class="fas fa-globe-americas"></i></span>
-          <h4>Market Expansion &amp; Risk Valuation</h4>
-          <p>Formulating entry risk profiles, competitor intelligence matrices, and regulatory alignment across emerging zones.</p>
-        </div>
-        <div class="service-card">
-          <span class="icon"><i class="fas fa-search-dollar"></i></span>
-          <h4>Onboarding Problem Evaluation</h4>
-          <p>Deconstructing operational friction, analyzing activation bottlenecks, and blueprinting robust systemic architectures.</p>
-        </div>
-        <div class="service-card">
-          <span class="icon"><i class="fas fa-chart-line"></i></span>
-          <h4>Operational Planning &amp; Competitive Benchmarking</h4>
-          <p>Mapping workflows against industry-leading indicators, forecasting assets, and building comparative baselines.</p>
-        </div>
-        <div class="service-card">
-          <span class="icon"><i class="fas fa-clipboard-check"></i></span>
-          <h4>Feasibility Audits &amp; Execution Planning</h4>
-          <p>Conducting risk-reward architecture deep dives and generating deterministic playbooks to eliminate vulnerabilities.</p>
-        </div>
-        <div class="service-divider">— Product Strategy &amp; Lifecycle Metrics —</div>
-        <div class="service-card">
-          <span class="icon"><i class="fas fa-sync-alt"></i></span>
-          <h4>Product Lifecycle Architecture (PLA)</h4>
-          <p>Synthesizing product performance data from discovery through release tracking, maximizing portfolio yield.</p>
-        </div>
-        <div class="service-card">
-          <span class="icon"><i class="fas fa-search-plus"></i></span>
-          <h4>Product Portfolio Audit &amp; Optimization</h4>
-          <p>Deep-dive telemetry mapping user metrics, tech debt, and strategic features to unlock operational targets.</p>
-        </div>
-        <div class="service-card">
-          <span class="icon"><i class="fas fa-user-astronaut"></i></span>
-          <h4>UX Analytics &amp; Product Interface Metrics</h4>
-          <p>Translating behavioral pathways, churn intelligence, and conversion funnels into concrete roadmaps.</p>
-        </div>
-      </div>
-
-      <!-- SECTORS -->
-      <div class="sectors-container fade-up">
-        <div style="text-align:center;margin-bottom:20px;">
-          <span class="section-label" style="font-size:0.6rem;color:var(--text-secondary);">Industrial Verticals</span>
-          <h3 style="font-size:1.5rem;font-weight:700;">Target Sectors for Analytical Services</h3>
-        </div>
-        <div class="sectors-grid">
-          <div class="sector-tag"><i class="fas fa-laptop-code"></i>Digital Products &amp; SaaS</div>
-          <div class="sector-tag"><i class="fas fa-hand-holding-usd"></i>EdTech &amp; Social Media</div>
-          <div class="sector-tag"><i class="fas fa-shopping-basket"></i>E‑Commerce &amp; Logistics</div>
-          <div class="sector-tag"><i class="fas fa-network-wired"></i>Tech Startups &amp; Enterprises</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects" class="projects-section">
-    <div class="container">
-      <div class="fade-up" style="text-align:center;">
-        <span class="section-label">Case Metrics</span>
-        <h2 class="section-title">Strategic System Analyses</h2>
-        <p style="color:var(--text-secondary);max-width:650px;margin:0 auto;line-height:1.7;">
-          Selected case studies demonstrating rigorous, data-driven analytical impact across competitive spaces.
-        </p>
-      </div>
-      <div class="projects-grid">
-        <div class="project-card fade-up">
-          <h3>FaridEx Labs Platform</h3>
-          <p>A rigorous modeling platform designed for analyzing digital product assets, feature hypotheses, and monetization metrics under regional economic constraints.</p>
-          <a href="FaridEx_Labs.html" class="project-link">Explore Lab <i class="fas fa-arrow-right"></i></a>
-        </div>
-        <div class="project-card fade-up">
-          <h3>Market Synthesis Reports</h3>
-          <p>Bespoke executive intelligence deep dives, rigorous competitor indexing, and structural product analytics extracted from active regional industry metrics.</p>
-          <a href="Market-synthesis-reports.html" class="project-link">Access Reports <i class="fas fa-arrow-right"></i></a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROFILE -->
-  <section id="profile" class="profile-section">
-    <div class="container">
-      <div class="profile-content fade-up">
-        <span class="section-label">Executive Profile</span>
-        <h2 class="section-title">Ghulam Farid</h2>
-        <div class="profile-quote">“Integrating data science mechanics into business management models unlocks real transaction clarity and sustainable market advantages.”</div>
-        <p class="profile-text">
-          An enterprise management and product analyst operating at the intersection of quantitative data science, functional business positioning, and workflow optimization. He partners with executive teams, investment operators, and corporate boards to provide empirical clarity into asset configuration, operational friction points, and expansion targets.
-        </p>
-        <p class="profile-text">
-          Leveraging a technical foundation in Data Science alongside corporate structural frameworks, Ghulam develops predictive financial models, comprehensive target analyses, and structural scaling strategies. This methodology equips modern companies with complete operational transparency and verified risk analytics.
-        </p>
-        <p style="margin-top:30px;font-weight:600;color:var(--text-primary);font-size:0.95rem;">
-          📍 Lahore, Pakistan | Available for institutional enterprise evaluation briefs and metrics-driven contracts.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="contact-section">
-    <div class="container">
-      <div class="contact-grid">
-        <div class="fade-up">
-          <span class="section-label">Institutional Engagement</span>
-          <h2 class="section-title">Initiate an Evaluation Profile</h2>
-          <p style="color:var(--text-secondary);margin-bottom:30px;line-height:1.7;">
-            Request a corporate analytics engagement regarding your product pipeline metrics, ecosystem transformation paths, or operational performance frameworks.
-          </p>
-          <div class="contact-details">
-            <div class="contact-item"><h4>Secure Correspondence</h4><p>gf1488360@gmail.com</p></div>
-            <div class="contact-item"><h4>Direct Access Channel</h4><p>+92 308 6007904</p></div>
-            <div class="contact-item"><h4>Corporate Network</h4><p>linkedin.com/in/ghulam‑farid‑29514a336</p></div>
-          </div>
-        </div>
-        <div class="contact-form-wrapper fade-up">
-          <form class="contact-form" action="https://formspree.io/f/mnjvrrvr" method="POST">
-            <input type="hidden" name="_subject" value="Strategic Analysis Inquiry - Ghulam Farid" />
-            <input type="text" name="name" placeholder="Full Name" required />
-            <input type="email" name="_replyto" placeholder="Email Address" required />
-            <input type="text" name="subject" placeholder="Operational Focus Area / Analysis Scope" required />
-            <textarea rows="4" name="message" placeholder="Provide an outline of your system analysis or product metrics requirements..." required></textarea>
-            <button type="submit">Submit Portfolio Request</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
   <footer>
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h3 style="font-family:'Space Grotesk';margin-bottom:12px;">Ghulam Farid</h3>
-          <p style="font-size:0.8rem;line-height:1.8;color:rgba(255,255,255,0.6);">
-            Business Management &amp; Product Analyst<br />Data Science Methodologies Integrated into System Evaluation Frameworks.
-          </p>
+          <h3 style="color:#fff;margin-bottom:8px;">Ghulam Farid</h3>
+          <p style="color:rgba(255,255,255,0.68);font-size:0.82rem;">Business Management &amp; Product Strategist · Lahore, Pakistan</p>
         </div>
-        <div style="display:flex;gap:60px;">
-          <div class="footer-links">
-            <h4 style="color:var(--white);margin-bottom:12px;font-size:0.8rem;letter-spacing:1px;">Practice</h4>
-            <a href="#competencies">Capabilities</a>
-            <a href="#services">Services</a>
-            <a href="#projects">Projects</a>
-          </div>
-          <div class="footer-links">
-            <h4 style="color:var(--white);margin-bottom:12px;font-size:0.8rem;letter-spacing:1px;">Channels</h4>
-            <a href="#contact">Engagement Profile</a>
-            <span style="display:block;margin-top:8px;color:rgba(255,255,255,0.7);">gf1488360@gmail.com</span>
-          </div>
+        <div>
+          <a href="index.html">About</a>
+          <a href="education.html">Education</a>
+          <a href="skills.html">Skills</a>
+        </div>
+        <div>
+          <a href="experience.html">Experience</a>
+          <a href="projects.html">Projects</a>
+          <a href="connect.html">Connect with me</a>
         </div>
       </div>
-      <div class="footer-bottom">
-        <p>© 2026 Ghulam Farid — Business Management &amp; Product Analyst | All Rights Reserved.</p>
-      </div>
+      <div class="footer-bottom">© 2026 Ghulam Farid. All Rights Reserved.</div>
     </div>
   </footer>
 
   <script>
     (function(){
-      // ----- TYPEWRITER -----
-      (function initTypewriter() {
-        const heroTitle = document.getElementById('heroTitle');
-        const heroRole = document.getElementById('heroRole');
-        const heroDesc = document.getElementById('heroDesc');
-        const heroBtns = document.getElementById('heroBtns');
-        const phase1 = 'Welcome to FaridStrategy';
-        const phase2 = 'Data‑Driven Strategy. <span class="highlight">Operational Clarity.</span> Sustainable Growth.';
-        let charIndex = 0, isDeleting = false, currentPhase = 1;
-        function typeLoop() {
-          if (currentPhase === 1) {
-            if (charIndex <= phase1.length) {
-              heroTitle.innerHTML = phase1.substring(0, charIndex) + '<span class="typing-cursor"></span>';
-              charIndex++;
-              setTimeout(typeLoop, 60);
-            } else { currentPhase = 2; setTimeout(typeLoop, 1200); }
-          } else if (currentPhase === 2) {
-            if (charIndex >= 0) {
-              heroTitle.innerHTML = phase1.substring(0, charIndex) + '<span class="typing-cursor"></span>';
-              charIndex--;
-              setTimeout(typeLoop, 30);
-            } else { currentPhase = 3; charIndex = 0; setTimeout(typeLoop, 300); }
-          } else if (currentPhase === 3) {
-            const raw = 'Your Vision. My Strategy. Sustainable Growth.';
-            if (charIndex <= raw.length) {
-              const display = raw.substring(0, charIndex);
-              const styled = display.replace('My Strategy.', '<span class="highlight">My Strategy.</span>');
-              heroTitle.innerHTML = styled + '<span class="typing-cursor"></span>';
-              charIndex++;
-              setTimeout(typeLoop, 55);
-            } else {
-              heroTitle.innerHTML = 'Your Vision. <span class="highlight">My Strategy.</span> Sustainable Growth.';
-              setTimeout(() => {
-                heroRole.classList.add('visible');
-                setTimeout(() => {
-                  heroDesc.classList.add('visible');
-                  setTimeout(() => { heroBtns.classList.add('visible'); }, 300);
-                }, 300);
-              }, 400);
-            }
-          }
+      const openBtn = document.getElementById('openDrawer'), closeBtn = document.getElementById('closeDrawer'), drawer = document.getElementById('mobileDrawer');
+      if (openBtn && drawer) openBtn.addEventListener('click', () => { drawer.classList.add('open'); drawer.setAttribute('aria-hidden', 'false'); });
+      if (closeBtn && drawer) closeBtn.addEventListener('click', () => { drawer.classList.remove('open'); drawer.setAttribute('aria-hidden', 'true'); });
+      if (drawer) drawer.addEventListener('click', (e) => { if (e.target === drawer) { drawer.classList.remove('open'); drawer.setAttribute('aria-hidden', 'true'); } });
+
+      const el = document.getElementById('three-canvas');
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (el && window.THREE && !reduced) {
+        const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(60, innerWidth / innerHeight, 0.1, 1000);
+        cam.position.set(0, 16, 44);
+        const ren = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+        ren.setSize(innerWidth, innerHeight); ren.setPixelRatio(Math.min(devicePixelRatio, 2));
+        el.appendChild(ren.domElement);
+        const grp = new THREE.Group(), pts = [];
+        const count = innerWidth < 768 ? 28 : 75;
+        for (let i = 0; i < count; i++) {
+          const m = new THREE.Mesh(new THREE.OctahedronGeometry(0.4, 0), new THREE.MeshBasicMaterial({ color: 0x007BFF, wireframe: true, transparent: true, opacity: 0.2 }));
+          m.position.set((Math.random()-0.5)*80, (Math.random()-0.5)*40, (Math.random()-0.5)*45);
+          m.userData = { dx: (Math.random()-0.5)*0.03, dy: (Math.random()-0.5)*0.03, p: Math.random()*6.28 };
+          grp.add(m); pts.push(m);
         }
-        setTimeout(typeLoop, 500);
-      })();
-
-      // ----- CUSTOM CURSOR -----
-      (function initCursor() {
-        const cursor = document.getElementById('customCursor');
-        const ring = document.getElementById('customCursorRing');
-        document.addEventListener('mousemove', (e) => {
-          cursor.style.left = e.clientX + 'px';
-          cursor.style.top = e.clientY + 'px';
-          setTimeout(() => {
-            ring.style.left = e.clientX + 'px';
-            ring.style.top = e.clientY + 'px';
-          }, 25);
-        });
-        document.querySelectorAll('a, button, input, textarea, .service-card, .project-card, .advantage-card, .stat-card, .matrix-card, .sector-tag').forEach(el => {
-          el.addEventListener('mouseenter', () => document.body.classList.add('hovered-node'));
-          el.addEventListener('mouseleave', () => document.body.classList.remove('hovered-node'));
-        });
-      })();
-
-      // ----- THREE.JS NETWORK -----
-      (function initThree() {
-        const container = document.getElementById('three-canvas');
-        if (!container) return;
-        const scene = new THREE.Scene();
-        const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
-        camera.position.set(0, 18, 45);
-        camera.lookAt(0, 0, 0);
-        const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
-        renderer.setSize(window.innerWidth, window.innerHeight);
-        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-        renderer.setClearColor(0x000000, 0);
-        container.appendChild(renderer.domElement);
-
-        const grid = new THREE.GridHelper(140, 40, 0x007BFF, 0xEEF3F8);
-        grid.position.y = -16;
-        grid.material.opacity = 0.12;
-        grid.material.transparent = true;
-        scene.add(grid);
-
-        const nodeGroup = new THREE.Group();
-        const colors = [0x29A8FF, 0x007BFF, 0x081F63, 0xFFFFFF];
-        const geometries = [
-          new THREE.BoxGeometry(0.6, 0.6, 0.6),
-          new THREE.SphereGeometry(0.45, 6, 6),
-          new THREE.IcosahedronGeometry(0.45, 0),
-          new THREE.OctahedronGeometry(0.45, 0)
-        ];
-        const nodes = [];
-        const nodeCount = 130;
-        for (let i = 0; i < nodeCount; i++) {
-          const geo = geometries[Math.floor(Math.random() * geometries.length)];
-          const mat = new THREE.MeshBasicMaterial({
-            color: colors[Math.floor(Math.random() * colors.length)],
-            transparent: true,
-            opacity: 0.15 + Math.random() * 0.25,
-            wireframe: Math.random() > 0.6
+        scene.add(grp);
+        const lineMat = new THREE.LineBasicMaterial({ color: 0x007BFF, transparent: true, opacity: 0.06 });
+        const lines = new THREE.LineSegments(new THREE.BufferGeometry(), lineMat);
+        scene.add(lines);
+        const threshold = innerWidth < 768 ? 14 : 17;
+        function loop() {
+          requestAnimationFrame(loop);
+          const pos = [];
+          pts.forEach((n, i) => {
+            n.position.x += Math.sin(performance.now()*0.0006 + n.userData.p)*n.userData.dx;
+            n.position.y += Math.cos(performance.now()*0.0006 + n.userData.p)*n.userData.dy;
+            n.rotation.y += 0.01;
+            for (let j = i+1; j < pts.length; j++) {
+              if (n.position.distanceTo(pts[j].position) < threshold) pos.push(n.position.x, n.position.y, n.position.z, pts[j].position.x, pts[j].position.y, pts[j].position.z);
+            }
           });
-          const mesh = new THREE.Mesh(geo, mat);
-          const range = 95;
-          mesh.position.set(
-            (Math.random() - 0.5) * range,
-            (Math.random() - 0.5) * 48 + 4,
-            (Math.random() - 0.5) * 55
-          );
-          mesh.userData = {
-            driftX: (Math.random() - 0.5) * 0.045,
-            driftY: (Math.random() - 0.5) * 0.045,
-            phase: Math.random() * Math.PI * 2,
-            rotSpeed: (Math.random() - 0.5) * 0.065,
-          };
-          nodeGroup.add(mesh);
-          nodes.push(mesh);
+          const g = new THREE.BufferGeometry();
+          g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+          lines.geometry.dispose(); lines.geometry = g;
+          ren.render(scene, cam);
         }
-        scene.add(nodeGroup);
-
-        const lineMaterial = new THREE.LineBasicMaterial({
-          color: 0x007BFF,
-          transparent: true,
-          opacity: 0.06
-        });
-        const lineMesh = new THREE.LineSegments(new THREE.BufferGeometry(), lineMaterial);
-        scene.add(lineMesh);
-
-        let mouseX = 0, mouseY = 0, targetX = 0, targetY = 0;
-        document.addEventListener('mousemove', (e) => {
-          mouseX = (e.clientX / window.innerWidth - 0.5) * 2;
-          mouseY = (e.clientY / window.innerHeight - 0.5) * 2;
-        });
-
-        function animate() {
-          requestAnimationFrame(animate);
-          grid.rotation.y = Math.sin(performance.now() * 0.00012) * 0.06;
-          nodes.forEach((node) => {
-            const ud = node.userData;
-            node.position.x += Math.sin(performance.now() * 0.0006 + ud.phase) * ud.driftX * 0.35;
-            node.position.y += Math.sin(performance.now() * 0.0007 + ud.phase * 1.3) * ud.driftY * 0.35;
-            node.rotation.x += ud.rotSpeed;
-            node.rotation.y += ud.rotSpeed * 1.3;
-            if (node.position.x > 50) node.position.x = -50;
-            if (node.position.x < -50) node.position.x = 50;
-            if (node.position.y > 30) node.position.y = -10;
-            if (node.position.y < -10) node.position.y = 30;
-          });
-          const positions = [];
-          const threshold = 20;
-          for (let i = 0; i < nodes.length; i++) {
-            for (let j = i + 1; j < nodes.length; j++) {
-              const a = nodes[i].position;
-              const b = nodes[j].position;
-              const dx = a.x - b.x, dy = a.y - b.y, dz = a.z - b.z;
-              const dist = Math.sqrt(dx*dx + dy*dy + dz*dz);
-              if (dist < threshold) {
-                positions.push(a.x, a.y, a.z);
-                positions.push(b.x, b.y, b.z);
-              }
-            }
-          }
-          const lineGeo = new THREE.BufferGeometry();
-          lineGeo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
-          lineMesh.geometry.dispose();
-          lineMesh.geometry = lineGeo;
-
-          targetX += (mouseX * 3.5 - targetX) * 0.08;
-          targetY += (mouseY * 1.8 - targetY) * 0.08;
-          camera.position.x = targetX;
-          camera.position.y = 18 - targetY * 0.8;
-          const scroll = window.scrollY / (document.documentElement.scrollHeight - window.innerHeight);
-          nodeGroup.position.y = scroll * 30;
-          grid.position.z = scroll * 20;
-          camera.lookAt(0, 0, 0);
-          renderer.render(scene, camera);
-        }
-        animate();
-        window.addEventListener('resize', () => {
-          camera.aspect = window.innerWidth / window.innerHeight;
-          camera.updateProjectionMatrix();
-          renderer.setSize(window.innerWidth, window.innerHeight);
-        });
-      })();
-
-      // ----- COUNTERS -----
-      (function initCounters() {
-        const counters = document.querySelectorAll('.counter');
-        let triggered = false;
-        const run = () => {
-          if (triggered) return;
-          triggered = true;
-          counters.forEach((el) => {
-            const target = parseInt(el.getAttribute('data-target'), 10);
-            const duration = 1600;
-            const start = performance.now();
-            function update(now) {
-              const elapsed = now - start;
-              const progress = Math.min(elapsed / duration, 1);
-              const eased = 1 - Math.pow(1 - progress, 3);
-              el.textContent = Math.floor(eased * target);
-              if (progress < 1) requestAnimationFrame(update);
-              else el.textContent = target;
-            }
-            requestAnimationFrame(update);
-          });
-        };
-        const observer = new IntersectionObserver((entries) => {
-          if (entries.some(e => e.isIntersecting)) { run(); observer.disconnect(); }
-        }, { threshold: 0.25 });
-        observer.observe(document.querySelector('.stats-section'));
-      })();
-
-      // ----- BENCHMARK BARS -----
-      (function initBars() {
-        const fills = document.querySelectorAll('.benchmark-fill');
-        const observer = new IntersectionObserver((entries) => {
-          entries.forEach(e => {
-            if (e.isIntersecting) {
-              const fill = e.target;
-              fill.style.width = fill.getAttribute('data-width');
-              observer.unobserve(fill);
-            }
-          });
-        }, { threshold: 0.2 });
-        fills.forEach(f => observer.observe(f));
-      })();
-
-      // ----- FADE-UP -----
-      (function initFadeUp() {
-        const els = document.querySelectorAll('.fade-up');
-        const observer = new IntersectionObserver((entries) => {
-          entries.forEach(e => {
-            if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
-          });
-        }, { threshold: 0.06 });
-        els.forEach(el => observer.observe(el));
-      })();
-
-      // ----- MOBILE MENU -----
-      (function initMobile() {
-        const toggle = document.getElementById('mobileToggle');
-        const overlay = document.getElementById('mobileMenuOverlay');
-        const close = document.getElementById('closeMobileMenu');
-        const open = () => overlay.classList.add('active');
-        const closeMenu = () => overlay.classList.remove('active');
-        if (toggle) toggle.addEventListener('click', open);
-        if (close) close.addEventListener('click', closeMenu);
-        overlay.addEventListener('click', (e) => { if (e.target === overlay) closeMenu(); });
-        document.querySelectorAll('.mobile-link').forEach(link => {
-          link.addEventListener('click', () => setTimeout(closeMenu, 250));
-        });
-      })();
-
-      // ----- AMBIENT GLOW PARALLAX -----
-      (function initGlow() {
-        const g1 = document.getElementById('glow1');
-        const g2 = document.getElementById('glow2');
-        window.addEventListener('scroll', () => {
-          const s = window.scrollY;
-          if (g1) g1.style.transform = `translate(${s * 0.08}px, ${s * 0.12}px) rotate(${s * 0.015}deg)`;
-          if (g2) g2.style.transform = `translate(${-s * 0.06}px, ${-s * 0.14}px) rotate(${-s * 0.01}deg)`;
-        });
-      })();
-
-      // ----- FLOATING ORB PARALLAX -----
-      (function initOrbs() {
-        const orbs = document.querySelectorAll('.floating-orb');
-        window.addEventListener('scroll', () => {
-          const s = window.scrollY * 0.04;
-          orbs.forEach((orb, i) => {
-            const offset = (i + 1) * 12;
-            orb.style.transform = `translate(${s * (0.6 + i * 0.12)}px, ${s * (0.4 + i * 0.1)}px)`;
-          });
-        });
-      })();
+        loop();
+        addEventListener('resize', () => { cam.aspect = innerWidth/innerHeight; cam.updateProjectionMatrix(); ren.setSize(innerWidth, innerHeight); });
+      }
     })();
   </script>
 </body>
